@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "jwalton/gh-docker-logs",
+    "synced_tag": "v2.2.2",
+    "synced_commit": "2741064ab9d7af54b0b1ffb6076cf64c16f0220e",
+    "archived": false
+  }
+}
